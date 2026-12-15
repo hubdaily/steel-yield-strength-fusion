@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行产物
+features_*.pt
+*.pth
+models/
+figure*.png
+training_curves*.png
+test_predictions*.csv
